@@ -1,0 +1,340 @@
+{
+    "categories": {
+      "1": { "id": 1, "name": "Camera" },
+      "2": { "id": 2, "name": "Lens" },
+      "3": { "id": 3, "name": "Gimbal" },
+      "4": { "id": 4, "name": "Accessories" }
+    },
+    "products": {
+      "1": {
+        "id": 1,
+        "title": "EOS R7 Mirrorless Camera Body",
+        "price": 503.0,
+        "description": "Máy ảnh Mirrorless Canon chất lượng cao, cảm biến APS-C.",
+        "category": "Camera",
+        "image": "EOS R7 Mirrorless Camera Body .png",
+        "quantity": 10
+      },
+      "2": {
+        "id": 2,
+        "title": "Alpha a6400 with E PZ 16-50mm F3.5-5.6 OSS II",
+        "price": 550.0,
+        "description": "Combo máy ảnh Sony Alpha và ống kính kit nhỏ gọn.",
+        "category": "Camera",
+        "image": "ILCE6400KB_A6400_EPZ1650.jpeg",
+        "quantity": 3
+      },
+      "3": {
+        "id": 3,
+        "title": "55-210mm f4.5-6.3 E OSS E-Mount Lens Black",
+        "price": 610.0,
+        "description": "Ống kính tele zoom tầm xa cho máy ảnh Sony E-mount.",
+        "category": "Lens",
+        "image": "Sony_E_55210_OSS_Telephoto.jpg",
+        "quantity": 10
+      },
+      "4": {
+        "id": 4,
+        "title": "RF 75-300mm f/4-5.6 Lens (Canon RF)",
+        "price": 650.0,
+        "description": "Ống kính zoom tele Canon RF, thích hợp chụp thể thao.",
+        "category": "Lens",
+        "image": "7155C002_CANON_7155C002.jpg",
+        "quantity": 10
+      },
+      "5": {
+        "id": 5,
+        "title": "100-400mm f5-6.3 DG DN OS Cont. Lens Sony E mount",
+        "price": 800.0,
+        "description": "Ống kính siêu tele Sigma dành cho ngàm Sony E.",
+        "category": "Lens",
+        "image": "100400_DGDNSE.JPG",
+        "quantity": 10
+      },
+      "6": {
+        "id": 6,
+        "title": "E 11mm f/1.8 Lens",
+        "price": 850.0,
+        "description": "Ống kính góc siêu rộng khẩu độ lớn cho Sony APS-C.",
+        "category": "Lens",
+        "image": "SEL11F18_SONY_11mm.jpg",
+        "quantity": 20
+      },
+      "7": {
+        "id": 7,
+        "title": "12mm f/1.4 DC Contemporary Lens (Canon RF)",
+        "price": 1500.0,
+        "description": "Ống kính góc rộng Sigma khẩu độ lớn dành cho Canon RF.",
+        "category": "Lens",
+        "image": "C12DCRFS_C12DCSE_SIGMA_12mm_RF.jpg",
+        "quantity": 5
+      },
+      "8": {
+        "id": 8,
+        "title": "Alpha 1 Camera",
+        "price": 1600.0,
+        "description": "Flagship Sony Alpha 1, tốc độ chụp và độ phân giải cực cao.",
+        "category": "Camera",
+        "image": "Alpha 1_front.jpg",
+        "quantity": 10
+      },
+      "9": {
+        "id": 9,
+        "title": "Sony a9 III Camera Body Open Box",
+        "price": 200.0,
+        "description": "Máy ảnh Sony a9 III màn trập Global Shutter (Hàng mở hộp).",
+        "category": "Camera",
+        "image": "ILCE9M3B_Sony A9iii Body.jpg",
+        "quantity": 5
+      },
+      "10": {
+        "id": 10,
+        "title": "LUMIX G97 with 12-60mm",
+        "price": 300.0,
+        "description": "Máy ảnh Panasonic Lumix kèm ống kính đa dụng 12-60mm.",
+        "category": "Camera",
+        "image": "DCG97M_Panasonic-LUMIX-G97-Kit_500x.jpg",
+        "quantity": 10
+      },
+      "11": {
+        "id": 11,
+        "title": "OM-1 Mark II Mirrorless Camera Body",
+        "price": 350.0,
+        "description": "Máy ảnh OM System cảm biến M4/3 thế hệ mới.",
+        "category": "Camera",
+        "image": "V210040BU000_OM1_MKIIa.jpg",
+        "quantity": 10
+      },
+      "12": {
+        "id": 12,
+        "title": "ZV-E10 Mirrorless Camera with E PZ 16-50mm f/3.5-5.6 II Lens (Black)",
+        "price": 250.0,
+        "description": "Máy ảnh chuyên quay Vlog của Sony kèm lens kit.",
+        "category": "Camera",
+        "image": "ZVE10KB_ZVE10_EPZa.jpg",
+        "quantity": 10
+      },
+      "13": {
+        "id": 13,
+        "title": "OM-5 MK II Mirrorless Camera Black with 12-45 Lens",
+        "price": 500.0,
+        "description": "Máy ảnh nhỏ gọn OM-5 Mark II kèm ống kính 12-45mm.",
+        "category": "Camera",
+        "image": "V210071BU000_C61_OM-5MarkII_BLK_Front_1245-om_W.jpg",
+        "quantity": 5
+      },
+      "14": {
+        "id": 14,
+        "title": "Gimbal DJI Osmo Mobile 8 Standard",
+        "price": 370.0,
+        "description": "Tay cầm chống rung thế hệ mới cho điện thoại.",
+        "category": "Gimbal",
+        "image": "DJI_Osmo_Mobile_8__1_.jpg",
+        "quantity": 10
+      },
+      "15": {
+        "id": 15,
+        "title": "Gimbal DJI RS 4 Mini Combo",
+        "price": 100.0,
+        "description": "Gimbal nhỏ gọn cho máy ảnh mirrorless, bản Combo.",
+        "category": "Gimbal",
+        "image": "1740037543_1874871.jpg",
+        "quantity": 10
+      },
+      "16": {
+        "id": 16,
+        "title": "Gimbal DJI RS 4 Pro",
+        "price": 110.0,
+        "description": "Gimbal chuyên nghiệp tải trọng lớn cho nhà làm phim.",
+        "category": "Gimbal",
+        "image": "dji_rs_4_pro__6_.jpg",
+        "quantity": 5
+      },
+      "17": {
+        "id": 17,
+        "title": "Gimbal Zhiyun CRANE 4 Combo",
+        "price": 95.0,
+        "description": "Gimbal Zhiyun Crane 4 với tay cầm trợ lực.",
+        "category": "Gimbal",
+        "image": "crane_4__5_.jpg",
+        "quantity": 10
+      },
+      "18": {
+        "id": 18,
+        "title": "Đèn LED Neewer MS60B Bi-color",
+        "price": 120.0,
+        "description": "Đèn LED studio đổi màu nhiệt độ K linh hoạt.",
+        "category": "Accessories",
+        "image": "ms60b_bi_color___1_.jpg",
+        "quantity": 20
+      },
+      "19": {
+        "id": 19,
+        "title": "Thẻ nhớ Sony TOUGH 960GB CFexpress 4.0 Type A CEA-G960T",
+        "price": 650.0,
+        "description": "Thẻ nhớ siêu bền, tốc độ cao chuẩn CFexpress 4.0.",
+        "category": "Accessories",
+        "image": "1752054362_1906929.jpg",
+        "quantity": 10
+      },
+      "20": {
+        "id": 20,
+        "title": "Microphone DJI Mic 3 (2 TX + 1 RX + Hộp sạc)",
+        "price": 700.0,
+        "description": "Micro thu âm không dây tất cả trong một của DJI.",
+        "category": "Accessories",
+        "image": "DJI_Mic_3__1_.jpg",
+        "quantity": 5
+      },
+      "21": {
+        "id": 21,
+        "title": "Đèn flash Ricoh GF-2 dùng cho GR IV",
+        "price": 350.0,
+        "description": "Đèn flash rời nhỏ gọn thiết kế riêng cho Ricoh GR.",
+        "category": "Accessories",
+        "image": "Ricoh_GF-2__1_.jpg",
+        "quantity": 10
+      },
+      "22": {
+        "id": 22,
+        "title": "Tủ chống ẩm Andbon AD-30S",
+        "price": 720.0,
+        "description": "Tủ chống ẩm bảo vệ máy ảnh, dung tích 30 lít.",
+        "category": "Accessories",
+        "image": "andbon-ad-30s__2_.jpg",
+        "quantity": 5
+      },
+      "23": {
+        "id": 23,
+        "title": "Thẻ nhớ SDHC Lexar 32GB 150MB/s High-Performance 800x Pro",
+        "price": 510.0,
+        "description": "Thẻ nhớ SD tốc độ cao 150MB/s cho chụp ảnh.",
+        "category": "Accessories",
+        "image": "LSD0800P032G-BNNNG__1_.jpg",
+        "quantity": 10
+      },
+      "24": {
+        "id": 24,
+        "title": "GFX100RF Black",
+        "price": 660.0,
+        "description": "Máy ảnh Medium Format Fujifilm GFX100RF màu đen.",
+        "category": "Camera",
+        "image": "600024531_09 GFX100RF_rightDiagnal_black.jpg",
+        "quantity": 5
+      },
+      "25": {
+        "id": 25,
+        "title": "Alpha a7Cii Camera with 28-60 lens (Silver) BONUS Vlogger Kit",
+        "price": 420.0,
+        "description": "Combo Sony A7C II màu bạc kèm lens và bộ Vlogger.",
+        "category": "Camera",
+        "image": "ILCE7CM2LS_Sony A7Cii silver kit.jpg",
+        "quantity": 5
+      },
+      "30": {
+        "id": 30,
+        "title": "20-70mm FE f4 G lens",
+        "price": 260.0,
+        "description": "Ống kính zoom tiêu chuẩn khẩu độ f4 dòng G.",
+        "category": "Lens",
+        "image": "20-70mm FE f4 G lens .jpg",
+        "quantity": 5
+      },
+      "31": {
+        "id": 31,
+        "title": "R6 Mark III Mirrorless Camera with 24-105mm f/4-7.1 Lens",
+        "price": 400.0,
+        "description": "Canon R6 Mark III kèm ống kính đa dụng 24-105mm.",
+        "category": "Camera",
+        "image": "7084C018_R6_MKIII_KIT.jpg",
+        "quantity": 10
+      },
+      "32": {
+        "id": 32,
+        "title": "FX2 Digital Cinema Camera with XLR Handle Unit",
+        "price": 220.0,
+        "description": "Máy quay điện ảnh Sony FX2 kèm tay cầm XLR.",
+        "category": "Camera",
+        "image": "ILMEFX2_SONY_FX2XLR.jpg",
+        "quantity": 10
+      }
+    },
+    "users": {
+      "1": {
+        "id": 1,
+        "firstName": "Tèo",
+        "lastName": "Lê Văn",
+        "email": "lvteo@gmail.com",
+        "phone": "0913333333",
+        "username": "lvteo",
+        "password": "123",
+        "role": "user",
+        "image": "https://dummyjson.com/icon/lvteo/128",
+        "address": {
+          "address": "123 Đường ABC",
+          "city": "Ho Chi Minh"
+        },
+        "bank": {
+          "cardNumber": "1234567890123456",
+          "cardType": "Visa"
+        }
+      },
+      "2": {
+        "id": 2,
+        "firstName": "Út",
+        "lastName": "Trần Thị",
+        "email": "ttut@gmail.com",
+        "phone": "0903333333",
+        "username": "ttut",
+        "password": "123",
+        "role": "admin",
+        "image": "https://dummyjson.com/icon/ttut/128",
+        "address": {
+          "address": "456 Đường XYZ",
+          "city": "Hanoi"
+        },
+        "bank": {
+          "cardNumber": "9876543210987654",
+          "cardType": "Mastercard"
+        }
+      },
+      "4": {
+        "id": 4,
+        "firstName": "Viet",
+        "lastName": "Nguyen",
+        "email": "viethuu0@gmail.com",
+        "phone": "0913043396",
+        "username": "vietnguyen",
+        "password": "hashed_password_here",
+        "role": "admin",
+        "image": "https://dummyjson.com/icon/viet/128",
+        "address": {
+          "address": "789 Đường DEF",
+          "city": "Da Nang"
+        },
+        "bank": {
+          "cardNumber": "1111222233334444",
+          "cardType": "Visa"
+        }
+      },
+      "5": {
+        "id": 5,
+        "firstName": "aád",
+        "lastName": "User",
+        "email": "22t1020796@husc.edu.vn",
+        "phone": "1234567890",
+        "username": "aaduser",
+        "password": "hashed_password_here",
+        "role": "user",
+        "image": "https://dummyjson.com/icon/aad/128",
+        "address": {
+          "address": "321 Đường GHI",
+          "city": "Hue"
+        },
+        "bank": {
+          "cardNumber": "5555666677778888",
+          "cardType": "JCB"
+        }
+      }
+    }
+  }
